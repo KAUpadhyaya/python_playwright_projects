@@ -1,0 +1,9 @@
+{
+  "user_credentials": {
+    "username": "admin",
+    "password": "admin@123"
+  },
+  "base_url": "http://localhost:3000"
+
+
+}

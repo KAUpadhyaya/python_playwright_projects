@@ -1,0 +1,5 @@
+$env:TEST_ENV="uat"
+$env:TEST_ENV="qc"
+
+pytest .\tests\tests_verifyFolders.py
+
